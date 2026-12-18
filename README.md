@@ -4,7 +4,9 @@ Build an interactive Snapchat Lens from Blender. Edit a model beside a live port
 
 **[Download Blender Easy Lens 0.9.1](https://github.com/boona13/Blender-Easy-Lens/releases/download/v0.9.1/BlenderEasyLens-0.9.1.zip)** · [Setup and examples](docs/guide.md) · [What exports](docs/compatibility.md) · [Report an issue](https://github.com/boona13/Blender-Easy-Lens/issues)
 
-![Star Circuit in Blender with an editable graph, glasses and a live preview of Kai with a score of one](docs/workspace.png)
+![Star Circuit in Blender with a real performer, editable glasses, visual logic and a score of one](docs/star-circuit-live.png)
+
+*Star Circuit running on a recorded performance in Blender. Use Track MP4 to try your own footage.*
 
 ## Try it in two minutes
 
