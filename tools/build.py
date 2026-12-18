@@ -9,7 +9,7 @@ root = Path(__file__).resolve().parents[1]
 
 def build():
     package = root / "blender_easy_lens"
-    path = root / "dist" / "BlenderEasyLens-0.9.0.zip"
+    path = root / "dist" / "BlenderEasyLens-0.9.1.zip"
     path.parent.mkdir(exist_ok=True)
     assets = [p for p in package.iterdir() if p.suffix in (".py", ".js", ".glsl")]
     assets.extend(package / "data" / f"portrait.{ext}" for ext in ("jpg", "json"))

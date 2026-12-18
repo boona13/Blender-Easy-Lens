@@ -29,6 +29,14 @@ class Tests(unittest.TestCase):
                     "queued", job.job("http://localhost:8188", root / "examples/swatch.json", p, print)
                 )
 
+    def test_empty_queue_response(self):
+        with patch.object(job, "build_opener") as opener:
+            response = opener.return_value.open.return_value.__enter__.return_value
+            response.read.return_value = b""
+            self.assertEqual(job.request("http://127.0.0.1:8188/queue", {"delete": ["only-me"]}), {})
+            with self.assertRaises(json.JSONDecodeError):
+                job.request("http://127.0.0.1:8188/prompt", {"prompt": {}})
+
     def test_invalid_endpoint(self):
         for url in [
             "file:///tmp",
@@ -45,7 +53,7 @@ class Tests(unittest.TestCase):
             job.check_glb(struct.pack("<4sIII4s", b"glTF", 2, len(j) + 20, len(j), b"JSON") + j)
 
     def test_archive(self):
-        with zipfile.ZipFile(next((root / "dist").glob("*.zip"))) as z:
+        with zipfile.ZipFile(root / "dist" / "BlenderEasyLens-0.9.1.zip") as z:
             self.assertIsNone(z.testzip())
             self.assertTrue(
                 all(n.startswith("blender_easy_lens/") and "__pycache__" not in n for n in z.namelist())

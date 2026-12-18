@@ -1,4 +1,4 @@
-# What exports in 0.9.0
+# What exports in 0.9.1
 
 Blender Live runs locally. A Snap build creates a separate recipe from the visible, pinned meshes and a supported subset of the graph. Compare a render and check on a phone before relying on matching placement, timing or lighting.
 
@@ -36,6 +36,6 @@ For a device project, import the GLB into Lens Studio, check size and pivot, the
 - Installed the ZIP into an isolated Blender 5.1.0 profile on macOS. Verified offline playback, all seven generated scenes, graph round trips, a rejected invalid graph, a registered matte, two-hand transforms, GLB export/reimport and mesh cache data.
 - Installed the optional worker into an empty home folder. Tested local video input, a file-fed stream and an unedited two-performer clip. Both tracks were present in 168 of 168 frames of that particular clip. Presence alone does not prove identity stability. Physical webcam behavior remains unverified.
 - Opened older development scenes and exercised materials, simulation, motion capture, head and body attachment, hand occlusion, masking, patch tracking and visual logic. Compared the local evaluator and JavaScript controller across 2,640 part frames. The legacy regression scenes and recordings are excluded from the public repository.
-- Ran the example workflows on an isolated CPU ComfyUI instance and applied a downloaded texture through Blender. Tested refused connections and mocked cancellation. Queue cancellation does not stop an already running prompt.
+- Ran the example workflows on an isolated CPU ComfyUI instance and applied a downloaded texture through Blender. Tested refused connections and cancellation with other jobs queued on the same local server. Queue cancellation does not stop an already running prompt.
 - Easy Lens CLI 0.2.104 passed strict **offline** validation for Star Circuit and its diagnostic variant. Earlier Star Circuit builds were exercised with Snap preview renders and a private phone test. The phone test confirmed one point, a blocked repeat tap and a successful tap after reset. The public ZIP was not sent to a phone. The five-counter strip has a synthetic decoding test and needs a fresh Snap render.
 - The portable CI suite checks packaging and core behavior. Full Blender, GPU, camera, phone and Specs tests are outside that suite.

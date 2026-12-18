@@ -18,7 +18,7 @@ def endpoint(url):
     if (
         p.scheme not in ("https", "http")
         or not p.hostname
-        or p.username != None
+        or p.username is not None
         or p.query
         or p.fragment
         or (p.scheme == "http" and p.hostname not in ("127.0.0.1", "localhost", "::1"))
@@ -37,7 +37,10 @@ def request(url, data=None, limit=8 * 1024**2):
         blob = f.read(limit + 1)
         if len(blob) > limit:
             raise ValueError("Response too large.")
-        return json.loads(blob) if limit == 8 * 1024**2 else blob
+        # POST /queue acknowledges deletion with an empty HTTP 200 response.
+    if data is not None and url.endswith("/queue") and not blob.strip():
+        return {}
+    return json.loads(blob) if limit == 8 * 1024**2 else blob
 
 
 def check_glb(blob):
@@ -89,7 +92,11 @@ def job(url, file, root, notify):
             (i for i, row in enumerate(queue.get("queue_pending", []), 1) if row[1] == token), None
         )
         notify("Queued · " + str(position) if position else "Running · " + token[:8])
-        time.sleep(1)
+        # Poll the local cancellation flag frequently without flooding the server.
+        for _ in range(20):
+            if (root / "cancel").exists():
+                break
+            time.sleep(0.05)
     else:
         raise ValueError("Monitoring timed out. Check ComfyUI history.")
     if entry.get("status", {}).get("status_str") == "error":

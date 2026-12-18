@@ -2,7 +2,7 @@
 bl_info = {
     "name": "Blender Easy Lens",
     "author": "Ibrahim Boona",
-    "version": (0, 9, 0),
+    "version": (0, 9, 1),
     "blender": (5, 1, 0),
     "category": "Import-Export",
     "location": "3D Viewport > Sidebar > Easy Lens",

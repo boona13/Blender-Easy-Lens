@@ -12,7 +12,7 @@ Pause on a pose and open **Studio tools → Freeze A**. Change a material and in
 
 ## Track your own footage
 
-Install FFmpeg on your PATH. Check with `ffmpeg -version`. Install 64-bit CPython 3.12 and download the [tagged source archive](https://github.com/boona13/Blender-Easy-Lens/archive/refs/tags/v0.9.0.zip). Extract the archive and open a terminal in the directory containing `requirements.txt`.
+Install FFmpeg on your PATH. Check with `ffmpeg -version`. Install 64-bit CPython 3.12 and download the [tagged source archive](https://github.com/boona13/Blender-Easy-Lens/archive/refs/tags/v0.9.1.zip). Extract the archive and open a terminal in the directory containing `requirements.txt`.
 
 On macOS or Linux run
 

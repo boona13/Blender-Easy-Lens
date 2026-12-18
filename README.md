@@ -2,13 +2,13 @@
 
 Build an interactive Snapchat Lens from Blender. Edit a model beside a live portrait, wire a tap or a smile to an action, then build a private test Lens with Snap’s Easy Lens CLI.
 
-**[Download Blender Easy Lens 0.9.0](https://github.com/boona13/Blender-Easy-Lens/releases/download/v0.9.0/BlenderEasyLens-0.9.0.zip)** · [Setup and examples](docs/guide.md) · [What exports](docs/compatibility.md) · [Report an issue](https://github.com/boona13/Blender-Easy-Lens/issues)
+**[Download Blender Easy Lens 0.9.1](https://github.com/boona13/Blender-Easy-Lens/releases/download/v0.9.1/BlenderEasyLens-0.9.1.zip)** · [Setup and examples](docs/guide.md) · [What exports](docs/compatibility.md) · [Report an issue](https://github.com/boona13/Blender-Easy-Lens/issues)
 
 ![Star Circuit in Blender with an editable graph, glasses and a live preview of Kai with a score of one](docs/workspace.png)
 
 ## Try it in two minutes
 
-1. Use **Blender 5.1**. Download **BlenderEasyLens-0.9.0.zip** above and keep it zipped. The GitHub source archive is for development.
+1. Use **Blender 5.1**. Download **BlenderEasyLens-0.9.1.zip** above and keep it zipped. The GitHub source archive is for development.
 2. In **Edit → Preferences → Add-ons**, open the drop-down menu at the top right, choose **Install from Disk**, select the ZIP and enable **Blender Easy Lens**.
 3. In a 3D Viewport, press **N** and open **Easy Lens → Start example → Star Circuit**. The example opens in a new scene in your file.
 4. Click the portrait or press **Test tap** while the game says Ready. The crown appears and the score goes up. Wait 1.5 seconds and try again.

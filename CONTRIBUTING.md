@@ -7,7 +7,7 @@ python3 tools/build.py
 python3 tests/test_release.py
 ```
 
-Install `dist/BlenderEasyLens-0.9.0.zip` in a separate Blender profile. For the Blender tests, use a shell with Blender on PATH and the installed add-on visible in your Blender scripts directory.
+Install `dist/BlenderEasyLens-0.9.1.zip` in a separate Blender profile. For the Blender tests, use a shell with Blender on PATH and the installed add-on visible in your Blender scripts directory.
 
 ```sh
 blender --background --factory-startup --addons blender_easy_lens --python-exit-code 1 --python tests/blender.py
@@ -29,11 +29,11 @@ Include the Blender version, OS, graphics device, CLI version if relevant, start
 
 ## Verify a release
 
-Run these commands from the folder containing the ZIP and its checksum. Windows users can compare `Get-FileHash BlenderEasyLens-0.9.0.zip -Algorithm SHA256` with the checksum file.
+Run these commands from the folder containing the ZIP and its checksum. Windows users can compare `Get-FileHash BlenderEasyLens-0.9.1.zip -Algorithm SHA256` with the checksum file.
 
 ```sh
-shasum -a 256 -c BlenderEasyLens-0.9.0.zip.sha256
-gh attestation verify BlenderEasyLens-0.9.0.zip --repo boona13/Blender-Easy-Lens
+shasum -a 256 -c BlenderEasyLens-0.9.1.zip.sha256
+gh attestation verify BlenderEasyLens-0.9.1.zip --repo boona13/Blender-Easy-Lens
 ```
 
 The tagged workflow builds the archive from tracked files. The ZIP uses fixed timestamps and uncompressed entries so local builds can reproduce its digest. GitHub provenance covers the ZIP. It does not sign Blender or the optional third-party dependencies.
