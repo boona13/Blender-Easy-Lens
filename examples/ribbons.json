@@ -1,0 +1,343 @@
+{
+  "1": {
+    "class_type": "EmptyImage",
+    "inputs": {
+      "width": 512,
+      "height": 512,
+      "batch_size": 1,
+      "color": 1510477
+    }
+  },
+  "2": {
+    "class_type": "EmptyImage",
+    "inputs": {
+      "width": 512,
+      "height": 160,
+      "batch_size": 1,
+      "color": 655327
+    }
+  },
+  "3": {
+    "class_type": "ImageCompositeMasked",
+    "inputs": {
+      "destination": [
+        "1",
+        0
+      ],
+      "source": [
+        "2",
+        0
+      ],
+      "x": 0,
+      "y": 0,
+      "resize_source": false
+    }
+  },
+  "4": {
+    "class_type": "EmptyImage",
+    "inputs": {
+      "width": 512,
+      "height": 47,
+      "batch_size": 1,
+      "color": 655327
+    }
+  },
+  "5": {
+    "class_type": "ImageCompositeMasked",
+    "inputs": {
+      "destination": [
+        "3",
+        0
+      ],
+      "source": [
+        "4",
+        0
+      ],
+      "x": 0,
+      "y": 195,
+      "resize_source": false
+    }
+  },
+  "6": {
+    "class_type": "EmptyImage",
+    "inputs": {
+      "width": 512,
+      "height": 15,
+      "batch_size": 1,
+      "color": 16772706
+    }
+  },
+  "7": {
+    "class_type": "ImageCompositeMasked",
+    "inputs": {
+      "destination": [
+        "5",
+        0
+      ],
+      "source": [
+        "6",
+        0
+      ],
+      "x": 0,
+      "y": 255,
+      "resize_source": false
+    }
+  },
+  "8": {
+    "class_type": "EmptyImage",
+    "inputs": {
+      "width": 512,
+      "height": 96,
+      "batch_size": 1,
+      "color": 655327
+    }
+  },
+  "9": {
+    "class_type": "ImageCompositeMasked",
+    "inputs": {
+      "destination": [
+        "7",
+        0
+      ],
+      "source": [
+        "8",
+        0
+      ],
+      "x": 0,
+      "y": 315,
+      "resize_source": false
+    }
+  },
+  "10": {
+    "class_type": "EmptyImage",
+    "inputs": {
+      "width": 512,
+      "height": 18,
+      "batch_size": 1,
+      "color": 16777215
+    }
+  },
+  "11": {
+    "class_type": "ImageCompositeMasked",
+    "inputs": {
+      "destination": [
+        "9",
+        0
+      ],
+      "source": [
+        "10",
+        0
+      ],
+      "x": 0,
+      "y": 430,
+      "resize_source": false
+    }
+  },
+  "12": {
+    "class_type": "EmptyImage",
+    "inputs": {
+      "width": 512,
+      "height": 48,
+      "batch_size": 1,
+      "color": 655327
+    }
+  },
+  "13": {
+    "class_type": "ImageCompositeMasked",
+    "inputs": {
+      "destination": [
+        "11",
+        0
+      ],
+      "source": [
+        "12",
+        0
+      ],
+      "x": 0,
+      "y": 465,
+      "resize_source": false
+    }
+  },
+  "14": {
+    "class_type": "EmptyImage",
+    "inputs": {
+      "width": 512,
+      "height": 512,
+      "batch_size": 1,
+      "color": 16718184
+    }
+  },
+  "15": {
+    "class_type": "EmptyImage",
+    "inputs": {
+      "width": 512,
+      "height": 160,
+      "batch_size": 1,
+      "color": 16768794
+    }
+  },
+  "16": {
+    "class_type": "ImageCompositeMasked",
+    "inputs": {
+      "destination": [
+        "14",
+        0
+      ],
+      "source": [
+        "15",
+        0
+      ],
+      "x": 0,
+      "y": 0,
+      "resize_source": false
+    }
+  },
+  "17": {
+    "class_type": "EmptyImage",
+    "inputs": {
+      "width": 512,
+      "height": 47,
+      "batch_size": 1,
+      "color": 16768794
+    }
+  },
+  "18": {
+    "class_type": "ImageCompositeMasked",
+    "inputs": {
+      "destination": [
+        "16",
+        0
+      ],
+      "source": [
+        "17",
+        0
+      ],
+      "x": 0,
+      "y": 195,
+      "resize_source": false
+    }
+  },
+  "19": {
+    "class_type": "EmptyImage",
+    "inputs": {
+      "width": 512,
+      "height": 15,
+      "batch_size": 1,
+      "color": 16772706
+    }
+  },
+  "20": {
+    "class_type": "ImageCompositeMasked",
+    "inputs": {
+      "destination": [
+        "18",
+        0
+      ],
+      "source": [
+        "19",
+        0
+      ],
+      "x": 0,
+      "y": 255,
+      "resize_source": false
+    }
+  },
+  "21": {
+    "class_type": "EmptyImage",
+    "inputs": {
+      "width": 512,
+      "height": 96,
+      "batch_size": 1,
+      "color": 16768794
+    }
+  },
+  "22": {
+    "class_type": "ImageCompositeMasked",
+    "inputs": {
+      "destination": [
+        "20",
+        0
+      ],
+      "source": [
+        "21",
+        0
+      ],
+      "x": 0,
+      "y": 315,
+      "resize_source": false
+    }
+  },
+  "23": {
+    "class_type": "EmptyImage",
+    "inputs": {
+      "width": 512,
+      "height": 18,
+      "batch_size": 1,
+      "color": 16777215
+    }
+  },
+  "24": {
+    "class_type": "ImageCompositeMasked",
+    "inputs": {
+      "destination": [
+        "22",
+        0
+      ],
+      "source": [
+        "23",
+        0
+      ],
+      "x": 0,
+      "y": 430,
+      "resize_source": false
+    }
+  },
+  "25": {
+    "class_type": "EmptyImage",
+    "inputs": {
+      "width": 512,
+      "height": 48,
+      "batch_size": 1,
+      "color": 16768794
+    }
+  },
+  "26": {
+    "class_type": "ImageCompositeMasked",
+    "inputs": {
+      "destination": [
+        "24",
+        0
+      ],
+      "source": [
+        "25",
+        0
+      ],
+      "x": 0,
+      "y": 465,
+      "resize_source": false
+    }
+  },
+  "27": {
+    "class_type": "ImageBatch",
+    "inputs": {
+      "image1": [
+        "13",
+        0
+      ],
+      "image2": [
+        "26",
+        0
+      ]
+    }
+  },
+  "28": {
+    "class_type": "SaveImage",
+    "inputs": {
+      "images": [
+        "27",
+        0
+      ],
+      "filename_prefix": "EasyLens/Ribbons"
+    }
+  }
+}

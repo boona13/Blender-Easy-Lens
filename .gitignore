@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+dist/
+*.blend*
+*.task
+*.mp4
+*.env
+.venv/
+*.log
+.ruff_cache/
