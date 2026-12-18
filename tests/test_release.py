@@ -53,8 +53,9 @@ class Tests(unittest.TestCase):
             job.check_glb(struct.pack("<4sIII4s", b"glTF", 2, len(j) + 20, len(j), b"JSON") + j)
 
     def test_archive(self):
-        with zipfile.ZipFile(root / "dist" / "BlenderEasyLens-0.9.1.zip") as z:
+        with zipfile.ZipFile(root / "dist" / "BlenderEasyLens-0.9.2.zip") as z:
             self.assertIsNone(z.testzip())
+            self.assertIn(b"Abderrahman Ait Ali", z.read("blender_easy_lens/data/CREDITS.md"))
             self.assertTrue(
                 all(n.startswith("blender_easy_lens/") and "__pycache__" not in n for n in z.namelist())
             )

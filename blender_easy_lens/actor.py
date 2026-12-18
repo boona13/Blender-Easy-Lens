@@ -301,11 +301,13 @@ class Actor:
         img = bpy.data.images.load(str(root / "portrait.jpg"), check_existing=False)
         try:
             img.colorspace_settings.name = "Non-Color"
-            if tuple(img.size) != (3240, 3840):
+            if tuple(img.size) != (4320, 5120):
                 raise ValueError("Invalid sample atlas")
-            data = np.empty(3240 * 3840 * 4, "f")
+            data = np.empty(4320 * 5120 * 4, "f")
             img.pixels.foreach_get(data)
-            self.portrait = (data.reshape(8, 480, 12, 270, 4) * 255 + 0.5).astype("uint8")
+            np.multiply(data, 255.0, out=data)
+            np.rint(data, out=data)
+            self.portrait = data.reshape(8, 640, 12, 360, 4).astype("uint8")
         finally:
             bpy.data.images.remove(img)
         self.track = json.loads((root / "portrait.json").read_text())
@@ -314,7 +316,7 @@ class Actor:
         self.count = len(self.track)
         self.playing = True
         self.seek(0)
-        self.label = "Kai · animated sample"
+        self.label = "Garden · recorded portrait"
 
     def seek(self, k):
         self.cursor = min(max(0, int(k)), max(0, self.count - 1))
@@ -404,7 +406,7 @@ class Actor:
                     arr = np.frombuffer(self.raw.read(BYTES), np.uint8).astype("f")
                 arr *= 1 / 255
                 self.texture = gpu.types.GPUTexture(
-                    (270, 480) if self.portrait is not None else (W, H),
+                    (360, 640) if self.portrait is not None else (W, H),
                     format="RGBA8",
                     data=gpu.types.Buffer("FLOAT", arr.size, arr),
                 )

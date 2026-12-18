@@ -1,4 +1,4 @@
-# What exports in 0.9.1
+# What exports in 0.9.2
 
 Blender Live runs locally. A Snap build creates a separate recipe from the visible, pinned meshes and a supported subset of the graph. Compare a render and check on a phone before relying on matching placement, timing or lighting.
 
@@ -21,7 +21,7 @@ Blender Live runs locally. A Snap build creates a separate recipe from the visib
 - Logic uses a 24 Hz clock. Graphs allow 128 nodes and 512 links. Use a timer's repeat setting or an interval trigger instead of a cycle. A Snap trigger needs an entry edge and one hold frame. Custom tap rectangles, continuous tracking conditions and Next look are local.
 - A color or opacity map is a Live feature. A bake can make a complex material easier to preview. The recipe cannot embed the baked texture. Intersecting transparent surfaces and reflected environments can differ from a Blender render.
 - Fast motion, occlusion and matching clothing can destabilize performer IDs. Depth from RGB is approximate. A supplied depth map is a static camera-aligned input. There is no depth-sensor stream or cross-session world map.
-- The desktop preview supports camera input through the optional worker. Check camera permissions locally. The public sample supplies synthetic face signals only. The filmed comparison used a separate local library with matched source clips.
+- The desktop preview supports camera input through the optional worker. Check camera permissions locally. Garden supplies measured face signals from a real recording. Use your own footage for hand or body tests. The filmed comparison used a separate local library with matched source clips.
 
 ## Lens Studio and Specs
 

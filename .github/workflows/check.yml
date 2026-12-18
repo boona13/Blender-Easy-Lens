@@ -39,4 +39,4 @@ jobs:
       - run: python3 tests/test_release.py
       - uses: actions/attest@1e69f48acb82d1966a394da916b4c1698aa569d6
         with:
-          subject-path: 'dist/BlenderEasyLens-0.9.1.zip'
+          subject-path: 'dist/BlenderEasyLens-0.9.2.zip'

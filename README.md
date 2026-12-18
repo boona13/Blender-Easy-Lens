@@ -2,7 +2,7 @@
 
 Build an interactive Snapchat Lens from Blender. Edit a model beside a live portrait, wire a tap or a smile to an action, then build a private test Lens with Snap’s Easy Lens CLI.
 
-**[Download Blender Easy Lens 0.9.1](https://github.com/boona13/Blender-Easy-Lens/releases/download/v0.9.1/BlenderEasyLens-0.9.1.zip)** · [Setup and examples](docs/guide.md) · [What exports](docs/compatibility.md) · [Report an issue](https://github.com/boona13/Blender-Easy-Lens/issues)
+**[Download Blender Easy Lens 0.9.2](https://github.com/boona13/Blender-Easy-Lens/releases/download/v0.9.2/BlenderEasyLens-0.9.2.zip)** · [Setup and examples](docs/guide.md) · [What exports](docs/compatibility.md) · [Report an issue](https://github.com/boona13/Blender-Easy-Lens/issues)
 
 ![Star Circuit in Blender with a real performer, editable glasses, visual logic and a score of one](docs/star-circuit-live.png)
 
@@ -10,13 +10,13 @@ Build an interactive Snapchat Lens from Blender. Edit a model beside a live port
 
 ## Try it in two minutes
 
-1. Use **Blender 5.1**. Download **BlenderEasyLens-0.9.1.zip** above and keep it zipped. The GitHub source archive is for development.
+1. Use **Blender 5.1**. Download **BlenderEasyLens-0.9.2.zip** above and keep it zipped. The GitHub source archive is for development.
 2. In **Edit → Preferences → Add-ons**, open the drop-down menu at the top right, choose **Install from Disk**, select the ZIP and enable **Blender Easy Lens**.
 3. In a 3D Viewport, press **N** and open **Easy Lens → Start example → Star Circuit**. The example opens in a new scene in your file.
 4. Click the portrait or press **Test tap** while the game says Ready. The crown appears and the score goes up. Wait 1.5 seconds and try again.
 5. In **Visual logic → Edit graph**, change **Score → Points** to 5. Press **Reset**, then **Test tap** to see five points.
 
-Kai, the animated portrait, runs offline. No account, tracking models or camera required. Save your Blender file to keep your scene and graph.
+Garden, the bundled recording of a real person, runs offline. No account, tracking models or camera required. Save your Blender file to keep your scene and graph.
 
 ## Build a private Snapchat test
 
@@ -29,7 +29,7 @@ easylens --version
 ```
 
 1. Return to Star Circuit. In **Easy Lens**, press **Check**. This checks your local selection or the meshes pinned in Live.
-2. Optionally choose **Street** as the actor and enable **Render preview after build**. Install [FFmpeg](https://ffmpeg.org/download.html) for MP4 playback. Kai is only available locally.
+2. Optionally choose **Street** as the actor and enable **Render preview after build**. Install [FFmpeg](https://ffmpeg.org/download.html) for MP4 playback. Garden plays locally.
 3. Press **Build Lens** and confirm. This sends the recipe to Snap. After the build, use **Play preview**, **Open in Easy Lens** or **Send to my Snapchat**. The phone push requires a separate confirmation. The add-on has no public publishing action.
 
 If Blender cannot find the CLI, set **Easy Lens executable** in add-on preferences. Use `command -v easylens` on macOS or `where.exe easylens` on Windows to find it. See [Snap’s CLI package](https://www.npmjs.com/package/@snap/easylens-cli).
@@ -56,4 +56,4 @@ If Blender cannot find the CLI, set **Easy Lens executable** in add-on preferenc
 
 Tested locally with Blender 5.1.0 on macOS and Easy Lens CLI 0.2.104. Windows and Linux Blender sessions still need field testing. [Test coverage and limitations](docs/compatibility.md) · [Build from source](CONTRIBUTING.md)
 
-Copyright Ibrahim Boona. Released under [GPL-3.0-or-later](LICENSE), including the original Kai sample and sample generators. Blender, Snap, ComfyUI, FFmpeg and the optional tracking models are separate projects with their own terms. This is an independent community add-on.
+Copyright Ibrahim Boona. Released under [GPL-3.0-or-later](LICENSE), for the add-on code. The Garden portrait uses [footage by Abderrahman Ait Ali](blender_easy_lens/data/CREDITS.md) under [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/). Blender, Snap, ComfyUI, FFmpeg and the optional tracking models are separate projects with their own terms. This is an independent community add-on.

@@ -2,7 +2,7 @@
 bl_info = {
     "name": "Blender Easy Lens",
     "author": "Ibrahim Boona",
-    "version": (0, 9, 1),
+    "version": (0, 9, 2),
     "blender": (5, 1, 0),
     "category": "Import-Export",
     "location": "3D Viewport > Sidebar > Easy Lens",
@@ -56,7 +56,7 @@ _ACTORS = [
     ("local-distance", "Distance", "Near to far"),
     ("local-signal", "Red jacket", "Hands up and arms out"),
     ("local-table", "Table", "Textured table, local only"),
-    ("local-sample", "Kai", "Built-in animated character"),
+    ("local-sample", "Garden", "Offline recorded portrait by Abderrahman Ait Ali · CC BY 3.0"),
 ]
 _LIBRARY = bool(os.environ.get("BEL_HOME"))
 _CHOICES = [
@@ -965,7 +965,7 @@ class BELPanel(bpy.types.Panel):
             col.prop(c, "rate")
         col.prop(c, "clip")
         if state.on and state.actor.portrait is not None and c.clip != "local-sample":
-            col.label(text="Using Kai locally", icon="INFO")
+            col.label(text="Using Garden locally", icon="INFO")
         if not (
             live.face_slots(c)
             or c.use_hand

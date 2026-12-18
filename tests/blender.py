@@ -43,7 +43,7 @@ def test():
         assert "traceStrip" in a.package(ctx)
         actor = a.live.studio.actor
         actor.select(cfg.clip)
-        assert actor.count == 96 and actor.portrait.shape == (8, 480, 12, 270, 4)
+        assert actor.count == 96 and actor.portrait.shape == (8, 640, 12, 360, 4)
         engine = a.logic_core.Engine(expected)
         engine.step({}, [(0.5, 0.5)])
         assert engine.score == 1 and engine.state == "Charged"

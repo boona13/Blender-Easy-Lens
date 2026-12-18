@@ -2,6 +2,10 @@
 
 [Install the ZIP and try Star Circuit](../README.md#try-it-in-two-minutes) before connecting a camera or CLI.
 
+![Star Circuit on the included Garden video in Blender](garden-preview.png)
+
+Garden uses [a four-second excerpt by Abderrahman Ait Ali](../blender_easy_lens/data/CREDITS.md). The portrait plays in a loop, and the add-on draws the glasses and interactive score on top. Use Test tap for repeatable input. To test open-mouth gestures with a larger range, try your own expressive recording.
+
 ## Preview a mesh
 
 Start in Object Mode with a wide 3D Viewport. Select one or more meshes, press **N → Easy Lens → Live Preview** and choose a placement. Showcase puts an object in front of the camera. Head follows the head. Face rig expects dimensions in centimeters, the chin at the origin, Z up and the front facing −Y. Tabletop uses a separate placement workflow.
@@ -12,7 +16,7 @@ Pause on a pose and open **Studio tools → Freeze A**. Change a material and in
 
 ## Track your own footage
 
-Install FFmpeg on your PATH. Check with `ffmpeg -version`. Install 64-bit CPython 3.12 and download the [tagged source archive](https://github.com/boona13/Blender-Easy-Lens/archive/refs/tags/v0.9.1.zip). Extract the archive and open a terminal in the directory containing `requirements.txt`.
+Install FFmpeg on your PATH. Check with `ffmpeg -version`. Install 64-bit CPython 3.12 and download the [tagged source archive](https://github.com/boona13/Blender-Easy-Lens/archive/refs/tags/v0.9.2.zip). Extract the archive and open a terminal in the directory containing `requirements.txt`.
 
 On macOS or Linux run
 
@@ -26,7 +30,7 @@ On Windows try
 py -3.12 tools/setup_tracking.py
 ```
 
-The installer downloads three Google MediaPipe models, verifies their SHA-256 hashes and installs the pinned Python packages in `~/.blender-easy-lens/Tracking/venv`. It leaves Blender's Python untouched. A platform without compatible wheels can still use Kai. If the worker fails, rerun the installer in a terminal and use its printed path for **Tracking Python** in add-on preferences.
+The installer downloads three Google MediaPipe models, verifies their SHA-256 hashes and installs the pinned Python packages in `~/.blender-easy-lens/Tracking/venv`. It leaves Blender's Python untouched. A platform without compatible wheels can still use Garden. If the worker fails, rerun the installer in a terminal and use its printed path for **Tracking Python** in add-on preferences.
 
 1. Restart Blender. Use **Live Preview → Track MP4** and choose a local clip with permission to use it. For two people in landscape video, enable **Body tracking → Fit next video or camera** first. Clips are sampled at 24 Hz for up to 30 seconds. Leave around 1 GB of temporary disk space per full-length decoded clip.
 2. For a webcam, select **Camera**, confirm and grant system access if prompted. **End camera** closes the input. Try a well-lit shot with the wrists and shoulders in frame.
@@ -66,7 +70,7 @@ Star Circuit starts in Ready. Both Tap and Mouth pass through the same Ready con
 - **Capture motion** evaluates the scene range. Choose a short range first. **Save motion cache** writes a ZIP containing `take.json` with frames, object names and world matrices plus NumPy arrays for positions, triangles, material indices, normals and active UVs where present. Instances share geometry per frame. It is a data export for tools, with no cache importer or Snap playback.
 - **Save JSON** exports a local recipe. **Check with Snap** submits an online catalog check. **Build Lens** submits the recipe for a private build. Both ask for confirmation. **Show files** opens the temporary build folder. Keep build receipts and identifiers private. Check the current recipe again after edits and rebuild before sending changes.
 - For experimental event logging, enable the Snap state HUD and **Diagnostic input strip** before building. Load the uncropped 9:16 diagnostic MP4 and select **Decode input strip to JSON**. Five 5-bit counters record tap, mouth, smile, brow and palm events at 24 Hz for subscribed inputs. The output reports counts between readable frames. Multiple events can coalesce and counters wrap at 32. Disable the strip for normal builds.
-- The Snap/Live wipe requires matching local actor footage and a corresponding render. The public download contains Kai only. The actor clips and sidecars used for the filmed comparison are excluded.
+- The Snap/Live wipe requires matching local actor footage and a corresponding render. The public download contains the local Garden recording only. The actor clips and sidecars used for the filmed comparison are excluded.
 
 ## Removing the add-on
 

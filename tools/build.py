@@ -9,10 +9,11 @@ root = Path(__file__).resolve().parents[1]
 
 def build():
     package = root / "blender_easy_lens"
-    path = root / "dist" / "BlenderEasyLens-0.9.1.zip"
+    path = root / "dist" / "BlenderEasyLens-0.9.2.zip"
     path.parent.mkdir(exist_ok=True)
     assets = [p for p in package.iterdir() if p.suffix in (".py", ".js", ".glsl")]
     assets.extend(package / "data" / f"portrait.{ext}" for ext in ("jpg", "json"))
+    assets.append(package / "data" / "CREDITS.md")
     with zipfile.ZipFile(path, "w") as z:
         for p in sorted(assets) + [root / "LICENSE"]:
             name = str(p.relative_to(root).as_posix()) if p.parent != root else "blender_easy_lens/LICENSE"
